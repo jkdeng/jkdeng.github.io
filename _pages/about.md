@@ -182,6 +182,7 @@ Orthogonality Analysis in LoRa Uplink Satellite Communications Affected by Doppl
   - Chengdu, China
 
 # 🎖 Honors and Awards
+- *2026*：Exemplary Reviewer award by IEEE Communications Letters.
 - *2022*: SICE Person of the Year in College (荣耀信通年度人物), UESTC
 - *2022*: Meritorious Winner, Mathematical Contest in Modeling (Held by COMAP, USA)
 - *2022*: Xiaomi Scholarship, UESTC
